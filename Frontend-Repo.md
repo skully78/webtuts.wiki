@@ -1,23 +1,67 @@
 My go to list of all the tools and resources I use on a regular basis
+## Resources
+*   [wwwhere.io](http://wwwhere.io/) - A curated list of tools and resources for people who make websites
 
-## Daily Visits
-*   [CSS Tricks](https://css-tricks.com/)
-*   [David Walsh](https://davidwalsh.name/)
-*   [Smashing Magazine](https://www.smashingmagazine.com/category/coding/)
-*   [CSS Weekly](http://css-weekly.com/)
-*   [JavaScript Weekly](http://javascriptweekly.com/)
+## Architecture
 
-## Learning
+### Static Sites
+*   [Jekyll](https://jekyllrb.com/?webdesignrepo)
+*   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
 
-### CSS
-*   [CSS Selectors](https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048/)
-*   [BEM](http://getbem.com/)
-*   [Sass Basics](http://sass-lang.com/guide/)
+### CMS + APIS
+*   [Wordpress](Wordpress)
+*   [DatoCMS](https://www.datocms.com/)
+*   [Contentful](https://www.contentful.com/)
 
-### JavaScript
-### JS Frameworks
+### UI Frameworks
+*   [Foundation](http://foundation.zurb.com/)
+*   [Bootstrap](http://getbootstrap.com/)
+*   [AngularJS Material](https://material.angularjs.org/latest/)
+
+### Version control
+*   [GitHub](https://github.com/)
+*   [Beanstalk](http://beanstalkapp.com/)
+*   [Bitbucket](https://bitbucket.org/)
+
 ### Workflow
-### Miscellaneous
+*   [Gulp](http://gulpjs.com/)
+*   [Yarn](https://yarnpkg.com/)
+*   [Codekit](https://codekitapp.com/)
+
+### Deployment
+*   [Transmit](http://panic.com/transmit/)
+*   [DeployBot](http://deploybot.com/)
+*   [Codeship](http://deploybot.com/)
+
+## Hosting & Domains
+*   [Netlify]()
+*   [AWS](https://aws.amazon.com/)
+*   [Firebase]()
+
+## Coding
+
+
+## Testing & Optimisation
+
+### Best practices
+*   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker)
+*   [W3C HTML validator](http://validator.w3.org/)
+
+### Accessibility
+*   [Check color contrast online](http://www.checkmycolours.com/)
+
+
+### Code Editors
+*   [Visual Studio Code](https://code.visualstudio.com/)
+*   [Sublime Text](http://www.sublimetext.com/)
+*   [Atom](https://atom.io/)
+
+### Online Editors
+*   [Codepen](http://codepen.io/)
+*   [JSBin](https://jsbin.com/?html,js,output)
+*   [JSFiddle](https://jsfiddle.net/)
+*   [Plunker](http://plnkr.co/)
+
 
 ## Plugins
 
@@ -67,48 +111,12 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Video.js](http://videojs.com/?webdesignrepo)
 
 
-## Architecture
 
-### Static Sites
-*   [Jekyll](https://jekyllrb.com/?webdesignrepo)
-*   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
-*   [Hugo](http://gohugo.io/)
-
-### CMS + APIS
-*   [Wordpress](Wordpress)
-*   [DatoCMS](https://www.datocms.com/)
-*   [Contentful](https://www.contentful.com/)
-*   [Forestry](https://forestry.io/)
-
-### UI Frameworks
-*   [Foundation](http://foundation.zurb.com/)
-*   [Bootstrap](http://getbootstrap.com/)
-*   [AngularJS Material](https://material.angularjs.org/latest/)
-
-### Version control
-*   [Beanstalk](http://beanstalkapp.com/)
-*   [GitHub](https://github.com/)
-*   [Bitbucket](https://bitbucket.org/)
-
-### Workflow
-
-*   [Gulp](http://gulpjs.com/)
-*   [Webpack](https://webpack.github.io/)
-*   [Yarn](https://yarnpkg.com/)
-*   [Codekit](https://codekitapp.com/)
-
-### Deployment
-*   [Transmit](http://panic.com/transmit/)
-*   [DeployBot](http://deploybot.com/)
-*   [Codeship](http://deploybot.com/)
 
 ## Tools
 
-### Best practices
-*   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker)
 *   [Real Favicon Generator](http://realfavicongenerator.net/)
-*   [W3C HTML validator](http://validator.w3.org/)
-*   [Check color contrast online](http://www.checkmycolours.com/)
+
 
 ### ACCESSIBILITY
 *   [Accessibility Guidelines](http://accessibility.voxmedia.com/)
@@ -145,20 +153,15 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Trello](https://trello.com/?webdesignrepo)
 *   [Helpscout]()
 
+## Set up
+
+
 
 
 ## Resources
 
-### Code Editors
-*   [Visual Studio Code](https://code.visualstudio.com/)
-*   [Sublime Text](http://www.sublimetext.com/)
-*   [Atom](https://atom.io/)
 
-### Online Editors
-*   [Codepen](http://codepen.io/)
-*   [JSBin](https://jsbin.com/?html,js,output)
-*   [JSFiddle](https://jsfiddle.net/)
-*   [Plunker](http://plnkr.co/)
+
 
 ### Iconography
 *   [IcoMoon](https://icomoon.io/app/#/select)
@@ -173,9 +176,25 @@ My go to list of all the tools and resources I use on a regular basis
 *   [OverAPI](http://overapi.com/)
 *   [Typography Cheatsheet](https://www.typewolf.com/cheatsheet/)
 
-## Hosting & Domains
-*   [Netlify]()
-*   [AWS](https://aws.amazon.com/)
-*   [Firebase]()
+
 
 *   [Namecheap](https://www.namecheap.com/?aff=104576)
+
+## Daily Visits
+*   [CSS Tricks](https://css-tricks.com/)
+*   [David Walsh](https://davidwalsh.name/)
+*   [Smashing Magazine](https://www.smashingmagazine.com/category/coding/)
+*   [CSS Weekly](http://css-weekly.com/)
+*   [JavaScript Weekly](http://javascriptweekly.com/)
+
+## Learning
+
+### CSS
+*   [CSS Selectors](https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048/)
+*   [BEM](http://getbem.com/)
+*   [Sass Basics](http://sass-lang.com/guide/)
+
+### JavaScript
+### JS Frameworks
+### Workflow
+### Miscellaneous
