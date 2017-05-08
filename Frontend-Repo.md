@@ -14,9 +14,6 @@ My go to list of all the tools and resources I use on a regular basis
 *   [BEM](http://getbem.com/)
 *   [Sass Basics](http://sass-lang.com/guide/)
 
-### HTML & Accessibility
-*   [A11Y Style Guide](http://a11y-style-guide.com/style-guide/section-forms.html)
-
 ### JavaScript
 ### JS Frameworks
 ### Workflow
@@ -75,16 +72,35 @@ My go to list of all the tools and resources I use on a regular basis
 ### Static Sites
 *   [Jekyll](https://jekyllrb.com/?webdesignrepo)
 *   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
+*   [Hugo](http://gohugo.io/)
 
-### CMS
+### CMS + APIS
 *   [Wordpress](Wordpress)
+*   [DatoCMS](https://www.datocms.com/)
+*   [Contentful](https://www.contentful.com/)
+*   [Forestry](https://forestry.io/)
 
-### CSS Frameworks
+### UI Frameworks
 *   [Foundation](http://foundation.zurb.com/)
 *   [Bootstrap](http://getbootstrap.com/)
 *   [AngularJS Material](https://material.angularjs.org/latest/)
 
+### Version control
+*   [Beanstalk](http://beanstalkapp.com/)
+*   [GitHub](https://github.com/)
+*   [Bitbucket](https://bitbucket.org/)
+
 ### Workflow
+
+*   [Gulp](http://gulpjs.com/)
+*   [Webpack](https://webpack.github.io/)
+*   [Yarn](https://yarnpkg.com/)
+*   [Codekit](https://codekitapp.com/)
+
+### Deployment
+*   [Transmit](http://panic.com/transmit/)
+*   [DeployBot](http://deploybot.com/)
+*   [Codeship](http://deploybot.com/)
 
 ## Tools
 
@@ -94,25 +110,25 @@ My go to list of all the tools and resources I use on a regular basis
 *   [W3C HTML validator](http://validator.w3.org/)
 *   [Check color contrast online](http://www.checkmycolours.com/)
 
+### ACCESSIBILITY
+*   [Accessibility Guidelines](http://accessibility.voxmedia.com/)
+*   [A11Y Style Guide](http://a11y-style-guide.com/style-guide/section-forms.html)
+*   [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
+*   [The A11Y Project](http://a11yproject.com/)
+
 ### Browser Addons
 
 ### Compatibility
 *   [Browser Stack](https://www.browserstack.com/?webdesignrepo)
 *   [Can I Use](http://caniuse.com/?webdesignrepo)
 
-### Code Workflow
-*   [Gulp](http://gulpjs.com/)
-*   [Webpack](https://webpack.github.io/)
-*   [Codekit](https://codekitapp.com/)
-
 ### Code Optimisation
-*   [CSSLint](https://github.com/CSSLint/csslint)
-*   [ESLint](http://eslint.org/?webdesignrepo)
 *   [Helium CSS](https://github.com/geuis/helium-css)
 *   [HTML Inspector](https://github.com/philipwalton/html-inspector)
+*   [CSS Stats](http://cssstats.com/)
 
 ### Convertors
-    * [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
+*   [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
 
 ### Image Optimisation
 *   [ImageOptim](https://imageoptim.com/mac)
@@ -123,6 +139,7 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 *   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/)
 *   [Pingdom](https://tools.pingdom.com/)
+*   [Sitespeed](http://www.sitespeed.io/)
 
 ### Management
 *   [Trello](https://trello.com/?webdesignrepo)
