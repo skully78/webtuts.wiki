@@ -1,5 +1,4 @@
-# Frontend Repo!
-My go to list of all the tools and resources I use on a regualr basis
+My go to list of all the tools and resources I use on a regular basis
 
 ## Daily Visits
 *   [CSS Tricks](https://css-tricks.com/)
@@ -34,36 +33,86 @@ My go to list of all the tools and resources I use on a regualr basis
 *   [Flickity](http://flickity.metafizzy.co/)
 *   [Glide](http://glide.jedrzejchalubek.com/)
 
-### Data
 ### Date & Time
 *   [Moment](http://momentjs.com/)
+
 ### Filter & Lists
+*   [Isotope](http://isotope.metafizzy.co/?webdesignrepo)
+*   [List](http://www.listjs.com/?webdesignrepo)
+*   [Mix It Up](https://mixitup.kunkalabs.com/?webdesignrepo)
+*   [Sortable](http://rubaxa.github.io/Sortable/?webdesignrepo)
+
 ### Maps
+*   [Google Maps API](https://developers.google.com/maps/web/)
+
+### Forms
+*   [Cleave](http://nosir.github.io/cleave.js/?webdesignrepo)
+
 ### Modal
+*   [Fluid Box](http://terrymun.github.io/Fluidbox/demo/index.html)
+*   [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/?webdesignrepo)
+*   [Photo Swipe](http://photoswipe.com/?webdesignrepo)
+
 ### Navigation
+*   [Headroom](http://wicky.nillia.ms/headroom.js/?webdesignrepo)
+*   [Pushy](https://www.christopheryee.ca/pushy/?webdesignrepo)
+
 ### Parallax
+*   [Parallax.js](http://matthew.wagerfield.com/parallax/?webdesignrepo)
+*   [Stellar](http://markdalgleish.com/projects/stellar.js/demos/?webdesignrepo)
+
 ### Search
+*   [Awesomplete](https://leaverou.github.io/awesomplete/)
+*   [Typeahead.js](http://twitter.github.io/typeahead.js/)
+
 ### Video
+*   [Vide](http://vodkabears.github.io/vide/?webdesignrepo)
+*   [Video.js](http://videojs.com/?webdesignrepo)
+
 
 ## Architecture
+
 ### Static Sites
+*   [Jekyll](https://jekyllrb.com/?webdesignrepo)
+*   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
+
 ### CMS
+*   [Wordpress](Wordpress)
+
 ### CSS Frameworks
-*   [Bootstrap](http://getbootstrap.com/)
 *   [Foundation](http://foundation.zurb.com/)
-*   [Materialize](http://materializecss.com/)
+*   [Bootstrap](http://getbootstrap.com/)
+*   [AngularJS Material](https://material.angularjs.org/latest/)
 
 ### Workflow
 
 ## Tools
+
+### Best practices
+*   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker)
+*   [Real Favicon Generator](http://realfavicongenerator.net/)
+*   [W3C HTML validator](http://validator.w3.org/)
+*   [Check color contrast online](http://www.checkmycolours.com/)
+
 ### Browser Addons
+
 ### Compatibility
+*   [Browser Stack](https://www.browserstack.com/?webdesignrepo)
+*   [Can I Use](http://caniuse.com/?webdesignrepo)
 
 ### Code Workflow
 *   [Gulp](http://gulpjs.com/)
 *   [Webpack](https://webpack.github.io/)
-*   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
 *   [Codekit](https://codekitapp.com/)
+
+### Code Optimisation
+*   [CSSLint](https://github.com/CSSLint/csslint)
+*   [ESLint](http://eslint.org/?webdesignrepo)
+*   [Helium CSS](https://github.com/geuis/helium-css)
+*   [HTML Inspector](https://github.com/philipwalton/html-inspector)
+
+### Convertors
+    * [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
 
 ### Image Optimisation
 *   [ImageOptim](https://imageoptim.com/mac)
@@ -75,18 +124,18 @@ My go to list of all the tools and resources I use on a regualr basis
 *   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/)
 *   [Pingdom](https://tools.pingdom.com/)
 
+### Management
+*   [Trello](https://trello.com/?webdesignrepo)
+*   [Helpscout]()
 
-
-### Convertors
-    * [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
 
 
 ## Resources
 
 ### Code Editors
 *   [Visual Studio Code](https://code.visualstudio.com/)
-*   [Atom](https://atom.io/)
 *   [Sublime Text](http://www.sublimetext.com/)
+*   [Atom](https://atom.io/)
 
 ### Online Editors
 *   [Codepen](http://codepen.io/)
@@ -95,8 +144,8 @@ My go to list of all the tools and resources I use on a regualr basis
 *   [Plunker](http://plnkr.co/)
 
 ### Iconography
-*   [Font Awesome](http://fontawesome.io/)
 *   [IcoMoon](https://icomoon.io/app/#/select)
+*   [Font Awesome](http://fontawesome.io/)
 
 ### Reference
 *   [CSS Colors](http://colours.neilorangepeel.com/)
@@ -108,3 +157,8 @@ My go to list of all the tools and resources I use on a regualr basis
 *   [Typography Cheatsheet](https://www.typewolf.com/cheatsheet/)
 
 ## Hosting & Domains
+*   [Netlify]()
+*   [AWS](https://aws.amazon.com/)
+*   [Firebase]()
+
+*   [Namecheap](https://www.namecheap.com/?aff=104576)
