@@ -4,63 +4,73 @@ My go to list of all the tools and resources I use on a regular basis
 
 ## Architecture
 
-### Static Sites
-*   [Jekyll](https://jekyllrb.com/?webdesignrepo)
-*   [ZURB Template](https://github.com/zurb/foundation-zurb-template)
+### Static ite generators
+*   [Jekyll](https://jekyllrb.com/?webdesignrepo) Transform your plain text into static websites and blogs.
+*   [ZURB Template](https://github.com/zurb/foundation-zurb-template) Official ZURB Template for Foundation for Sites.
+*   [Hexo](https://hexo.io/) A fast, simple & powerful blog framework, powered by Node.js.
 
 ### CMS + APIS
-*   [Wordpress](Wordpress)
 *   [DatoCMS](https://www.datocms.com/)
 *   [Contentful](https://www.contentful.com/)
+*   [Wordpress](Wordpress)
 
 ### UI Frameworks
-*   [Foundation](http://foundation.zurb.com/)
-*   [Bootstrap](http://getbootstrap.com/)
-*   [AngularJS Material](https://material.angularjs.org/latest/)
+*   [Foundation](http://foundation.zurb.com/) The Most Advanced Responsive Front-end Framework from ZURB
+*   [Bootstrap](http://getbootstrap.com/) Bootstrap, a sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development.
+*   [AngularJS Material](https://material.angularjs.org/latest/) Angular Material is both a UI Component framework and a reference implementation of Google's Material Design Specification.
 
 ### Version control
-*   [GitHub](https://github.com/)
-*   [Beanstalk](http://beanstalkapp.com/)
-*   [Bitbucket](https://bitbucket.org/)
+*   [GitHub](https://github.com/) Online project hosting using Git. Includes source-code browser, in-line editing, wikis, and ticketing.
+*   [Beanstalk](http://beanstalkapp.com/) Beanstalk is a complete code hosting workflow teams or individuals use to write, review and deploy their code.
+*   [Bitbucket](https://bitbucket.org/) Bitbucket is a free code DVCS hosting site for Git and Mercurial.
 
 ### Workflow
-*   [Gulp](http://gulpjs.com/)
-*   [Yarn](https://yarnpkg.com/)
-*   [Codekit](https://codekitapp.com/)
+*   [Gulp](http://gulpjs.com/) Build system automating tasks: minification and copying of all JavaScript files, static images, capable of watching files to automatically.
+*   [Yarn](https://yarnpkg.com/) Fast, reliable, and secure dependency management.
+*   [NPM](https://www.npmjs.org/) The default package manager for Node.js. Npm runs through the command line and manages dependencies for an application.
 
 ### Deployment
-*   [Transmit](http://panic.com/transmit/)
-*   [DeployBot](http://deploybot.com/)
-*   [Codeship](http://deploybot.com/)
+*   [Netlify](https://www.netlify.com/) CDN, Continuous deployment, 1 click HTTPS, and all the services you need.
+*   [DeployBot](http://deploybot.com/) Instantly deploy from GitHub and Bitbucket in one click.
+*   [Codeship](http://deploybot.com/) Codeship is a free hosted Continuous Delivery Service that integrates with GitHub and Bitbucket.
 
-## Hosting & Domains
-*   [Netlify]()
+## Hosting
+*   [Netlify](https://www.netlify.com/) CDN, Continuous deployment, 1 click HTTPS, and all the services you need.
 *   [AWS](https://aws.amazon.com/)
-*   [Firebase]()
+*   [Firebase](https://firebase.google.com/) Realtime Database, Cloud Storage, Fast and secure static web hosting
+*   [Surge](http://surge.sh/) Simple, single-command web publishing. Publish HTML, CSS, and JS for free, without leaving the command line.
 
-## Coding
+### Domains
+*   [Namecheap](https://www.namecheap.com/) Namecheap is a Domain Registrar and Web Host. We Thrive on Making Customers Happy.
+*   [Google Domains](https://domains.google/#/) Find a domain, create a site, and get custom email
 
 
 ## Testing & Optimisation
 
+### Accessibility
+*   [Check color contrast online](http://www.checkmycolours.com/)
+*   [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
+
 ### Best practices
 *   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker)
 *   [W3C HTML validator](http://validator.w3.org/)
+*   [Browser Stack](https://www.browserstack.com/?webdesignrepo)
 
-### Accessibility
-*   [Check color contrast online](http://www.checkmycolours.com/)
+### Code Optimisation
+*   [Helium CSS](https://github.com/geuis/helium-css)
+*   [HTML Inspector](https://github.com/philipwalton/html-inspector)
+*   [CSS Stats](http://cssstats.com/)
 
+### Image Optimisation
+*   [ImageOptim](https://imageoptim.com/mac)
+*   [Jpeg.io](https://www.jpeg.io/)
+*   [Tiny PNG](https://tinypng.com/)
 
-### Code Editors
-*   [Visual Studio Code](https://code.visualstudio.com/)
-*   [Sublime Text](http://www.sublimetext.com/)
-*   [Atom](https://atom.io/)
-
-### Online Editors
-*   [Codepen](http://codepen.io/)
-*   [JSBin](https://jsbin.com/?html,js,output)
-*   [JSFiddle](https://jsfiddle.net/)
-*   [Plunker](http://plnkr.co/)
+### Page Speed
+*   [Lighthouse](https://developers.google.com/web/tools/lighthouse/)
+*   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/)
+*   [Sitespeed](http://www.sitespeed.io/)
+*   [Web page test](http://www.webpagetest.org/)
 
 
 ## Plugins
@@ -111,57 +121,42 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Video.js](http://videojs.com/?webdesignrepo)
 
 
+## Applications
 
+### Code Editors
+*   [Visual Studio Code](https://code.visualstudio.com/)
+*   [Sublime Text](http://www.sublimetext.com/)
+*   [Atom](https://atom.io/)
 
-## Tools
+### Apps
+*   [Tower](https://www.git-tower.com/) The best Git client for Mac.
+*   [Codekit](https://codekitapp.com/)
+*   [Transmit](http://panic.com/transmit/) You need to transfer files. Maybe to an FTP or SFTP server, or the cloud via Amazon S3, or using WebDAV.
 
-*   [Real Favicon Generator](http://realfavicongenerator.net/)
+### Online Editors
+*   [Codepen](http://codepen.io/)
+*   [JSBin](https://jsbin.com/?html,js,output)
+*   [JSFiddle](https://jsfiddle.net/)
+*   [Plunker](http://plnkr.co/)
 
-
-### ACCESSIBILITY
-*   [Accessibility Guidelines](http://accessibility.voxmedia.com/)
-*   [A11Y Style Guide](http://a11y-style-guide.com/style-guide/section-forms.html)
-*   [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
-*   [The A11Y Project](http://a11yproject.com/)
-
-### Browser Addons
-
-### Compatibility
-*   [Browser Stack](https://www.browserstack.com/?webdesignrepo)
-*   [Can I Use](http://caniuse.com/?webdesignrepo)
-
-### Code Optimisation
-*   [Helium CSS](https://github.com/geuis/helium-css)
-*   [HTML Inspector](https://github.com/philipwalton/html-inspector)
-*   [CSS Stats](http://cssstats.com/)
-
-### Convertors
+### Generators
 *   [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
-
-### Image Optimisation
-*   [ImageOptim](https://imageoptim.com/mac)
-*   [Jpeg.io](https://www.jpeg.io/)
-*   [Tiny PNG](https://tinypng.com/)
-
-### Page Speed
-*   [Lighthouse](https://developers.google.com/web/tools/lighthouse/)
-*   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/)
-*   [Pingdom](https://tools.pingdom.com/)
-*   [Sitespeed](http://www.sitespeed.io/)
+*   [Real Favicon Generator](http://realfavicongenerator.net/)
+*   [List data](https://lists.design/)
 
 ### Management
 *   [Trello](https://trello.com/?webdesignrepo)
 *   [Helpscout]()
 
-## Set up
-
-
-
-
 ## Resources
 
+### ACCESSIBILITY
+*   [Accessibility Guidelines](http://accessibility.voxmedia.com/)
+*   [A11Y Style Guide](http://a11y-style-guide.com/style-guide/section-forms.html)
+*   [The A11Y Project](http://a11yproject.com/)
 
-
+### Compatibility
+*   [Can I Use](http://caniuse.com/?webdesignrepo)
 
 ### Iconography
 *   [IcoMoon](https://icomoon.io/app/#/select)
@@ -176,9 +171,6 @@ My go to list of all the tools and resources I use on a regular basis
 *   [OverAPI](http://overapi.com/)
 *   [Typography Cheatsheet](https://www.typewolf.com/cheatsheet/)
 
-
-
-*   [Namecheap](https://www.namecheap.com/?aff=104576)
 
 ## Daily Visits
 *   [CSS Tricks](https://css-tricks.com/)
