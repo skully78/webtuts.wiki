@@ -4,15 +4,15 @@ My go to list of all the tools and resources I use on a regular basis
 
 ## Architecture
 
-### Static ite generators
-*   [Jekyll](https://jekyllrb.com/?webdesignrepo) Transform your plain text into static websites and blogs.
+### Static site generators
+*   [Jekyll](https://jekyllrb.com/) Transform your plain text into static websites and blogs.
 *   [ZURB Template](https://github.com/zurb/foundation-zurb-template) Official ZURB Template for Foundation for Sites.
 *   [Hexo](https://hexo.io/) A fast, simple & powerful blog framework, powered by Node.js.
 
 ### CMS + APIS
-*   [DatoCMS](https://www.datocms.com/)
-*   [Contentful](https://www.contentful.com/)
-*   [Wordpress](Wordpress)
+*   [DatoCMS](https://www.datocms.com/) DatoCMS is an API-based administrative area for your static websites. 
+*   [Contentful](https://www.contentful.com/) Contentful is the essential content management infrastructure for projects of any size, with its flexible APIs and global CDN.
+*   [Wordpress](https://wordpress.org/) WordPress is open source software you can use to create a beautiful website, blog, or app.
 
 ### UI Frameworks
 *   [Foundation](http://foundation.zurb.com/) The Most Advanced Responsive Front-end Framework from ZURB
@@ -35,41 +35,41 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Codeship](http://deploybot.com/) Codeship is a free hosted Continuous Delivery Service that integrates with GitHub and Bitbucket.
 
 ## Hosting
-*   [Netlify](https://www.netlify.com/) CDN, Continuous deployment, 1 click HTTPS, and all the services you need.
+*   [Netlify](https://www.netlify.com/) CDN, Continuous deployment, 1 click HTTPS
 *   [AWS](https://aws.amazon.com/)
 *   [Firebase](https://firebase.google.com/) Realtime Database, Cloud Storage, Fast and secure static web hosting
 *   [Surge](http://surge.sh/) Simple, single-command web publishing. Publish HTML, CSS, and JS for free, without leaving the command line.
 
 ### Domains
-*   [Namecheap](https://www.namecheap.com/) Namecheap is a Domain Registrar and Web Host. We Thrive on Making Customers Happy.
+*   [Namecheap](https://www.namecheap.com/) Namecheap is a Domain Registrar and Web Host.
 *   [Google Domains](https://domains.google/#/) Find a domain, create a site, and get custom email
 
 
-## Testing & Optimisation
+## Testing & optimisation
 
 ### Accessibility
-*   [Check color contrast online](http://www.checkmycolours.com/)
-*   [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
+*   [Check color contrast online](http://www.checkmycolours.com/) a tool for checking foreground and background color combinations of all DOM elements. [online]
+*   [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb) Accessibility audit and element properties. [extension]
 
 ### Best practices
-*   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker)
-*   [W3C HTML validator](http://validator.w3.org/)
-*   [Browser Stack](https://www.browserstack.com/?webdesignrepo)
+*   [broken-link-checker](https://www.npmjs.com/package/broken-link-checker) Find broken links, missing images, etc in your HTML. [Node]
+*   [W3C HTML validator](http://validator.w3.org/) Markup Validation Service [online]
+*   [Browser Stack](https://www.browserstack.com/) Browsers & Mobile Devices for Live Testing [Online]
 
-### Code Optimisation
+### Code optimisation
 *   [Helium CSS](https://github.com/geuis/helium-css)
 *   [HTML Inspector](https://github.com/philipwalton/html-inspector)
 *   [CSS Stats](http://cssstats.com/)
 
-### Image Optimisation
-*   [ImageOptim](https://imageoptim.com/mac)
-*   [Jpeg.io](https://www.jpeg.io/)
-*   [Tiny PNG](https://tinypng.com/)
+### Image 0ptimisation
+*   [ImageOptim](https://imageoptim.com/mac) OSX - Removes bloated metadata. Saves disk space & bandwidth by compressing images without losing quality.
+*   [Jpeg.io](https://www.jpeg.io/) Convert any major image format into a highly optimized JPEG.
+*   [Tiny PNG](https://tinypng.com/) Smart PNG and JPEG compression.
 
-### Page Speed
-*   [Lighthouse](https://developers.google.com/web/tools/lighthouse/)
-*   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/)
-*   [Sitespeed](http://www.sitespeed.io/)
+### Page speed
+*   [Lighthouse](https://developers.google.com/web/tools/lighthouse/)  Googles automated tool for improving the quality of web pages auditing for performance, accessibility, and more. [Browser Ext]
+*   [Google PageSpeed](https://developers.google.com/speed/pagespeed/insights/) Make your web pages fast on all devices. [Online]
+*   [Sitespeed](http://www.sitespeed.io/) A set of Open Source tools that helps make your web pages faster. [Node]
 *   [Web page test](http://www.webpagetest.org/)
 
 
@@ -88,37 +88,37 @@ My go to list of all the tools and resources I use on a regular basis
 *   [Moment](http://momentjs.com/)
 
 ### Filter & Lists
-*   [Isotope](http://isotope.metafizzy.co/?webdesignrepo)
-*   [List](http://www.listjs.com/?webdesignrepo)
-*   [Mix It Up](https://mixitup.kunkalabs.com/?webdesignrepo)
-*   [Sortable](http://rubaxa.github.io/Sortable/?webdesignrepo)
+*   [Isotope](http://isotope.metafizzy.co/)
+*   [List](http://www.listjs.com/)
+*   [Mix It Up](https://mixitup.kunkalabs.com/)
+*   [Sortable](http://rubaxa.github.io/Sortable/)
 
 ### Maps
 *   [Google Maps API](https://developers.google.com/maps/web/)
 
 ### Forms
-*   [Cleave](http://nosir.github.io/cleave.js/?webdesignrepo)
+*   [Cleave](http://nosir.github.io/cleave.js/)
 
 ### Modal
 *   [Fluid Box](http://terrymun.github.io/Fluidbox/demo/index.html)
-*   [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/?webdesignrepo)
-*   [Photo Swipe](http://photoswipe.com/?webdesignrepo)
+*   [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/)
+*   [Photo Swipe](http://photoswipe.com/)
 
 ### Navigation
-*   [Headroom](http://wicky.nillia.ms/headroom.js/?webdesignrepo)
-*   [Pushy](https://www.christopheryee.ca/pushy/?webdesignrepo)
+*   [Headroom](http://wicky.nillia.ms/headroom.js/)
+*   [Pushy](https://www.christopheryee.ca/pushy/)
 
 ### Parallax
-*   [Parallax.js](http://matthew.wagerfield.com/parallax/?webdesignrepo)
-*   [Stellar](http://markdalgleish.com/projects/stellar.js/demos/?webdesignrepo)
+*   [Parallax.js](http://matthew.wagerfield.com/parallax/)
+*   [Stellar](http://markdalgleish.com/projects/stellar.js/demos/)
 
 ### Search
 *   [Awesomplete](https://leaverou.github.io/awesomplete/)
 *   [Typeahead.js](http://twitter.github.io/typeahead.js/)
 
 ### Video
-*   [Vide](http://vodkabears.github.io/vide/?webdesignrepo)
-*   [Video.js](http://videojs.com/?webdesignrepo)
+*   [Vide](http://vodkabears.github.io/vide/)
+*   [Video.js](http://videojs.com/)
 
 
 ## Applications
@@ -145,7 +145,7 @@ My go to list of all the tools and resources I use on a regular basis
 *   [List data](https://lists.design/)
 
 ### Management
-*   [Trello](https://trello.com/?webdesignrepo)
+*   [Trello](https://trello.com/)
 *   [Helpscout]()
 
 ## Resources
@@ -156,7 +156,7 @@ My go to list of all the tools and resources I use on a regular basis
 *   [The A11Y Project](http://a11yproject.com/)
 
 ### Compatibility
-*   [Can I Use](http://caniuse.com/?webdesignrepo)
+*   [Can I Use](http://caniuse.com/)
 
 ### Iconography
 *   [IcoMoon](https://icomoon.io/app/#/select)
