@@ -138,6 +138,7 @@ My go to list of all the tools and resources I use on a regular basis
 *   [JSBin](https://jsbin.com/?html,js,output)
 *   [JSFiddle](https://jsfiddle.net/)
 *   [Plunker](http://plnkr.co/)
+*   [Vectr](https://vectr.com) Free Vector Graphics Software
 
 ### Generators
 *   [Convert HTML to Markdown](https://www.browserling.com/tools/html-to-markdown)
